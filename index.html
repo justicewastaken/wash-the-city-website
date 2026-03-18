@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wash The City | Professional Pressure Washing | Hudson, WI</title>
+<meta name="description" content="Licensed and insured professional pressure washing in Hudson, WI and surrounding areas. Hot water pressure washers for superior results. Free estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue-deep: #0a1a3f;
+  --blue-primary: #1a3a7a;
+  --blue-mid: #2a4f9e;
+  --blue-bright: #3366cc;
+  --yellow: #c8ff00;
+  --yellow-bright: #d4ff2a;
+  --white: #ffffff;
+  --off-white: #f4f6fa;
+  --gray-light: #dde3ee;
+  --gray-text: #6b7a94;
+  --text-dark: #0d1b2a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Barlow', sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+/* NAV */
+header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(10, 26, 63, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 3px solid var(--yellow);
+  transition: box-shadow 0.3s;
+}
+header.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.3); }
+
+nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.6rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.nav-logo img {
+  height: 44px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  list-style: none;
+}
+.nav-links a {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--yellow); }
+
+.nav-cta {
+  background: var(--yellow) !important;
+  color: var(--blue-deep) !important;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-weight: 700 !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+}
+.nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(240,192,48,0.4);
+}
+
+.mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+.mobile-toggle span {
+  display: block;
+  width: 26px; height: 3px;
+  background: var(--white);
+  margin: 5px 0;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  background: url('images/hero-bg.jpg') center center / cover no-repeat;
+  padding: 100px 2rem 3rem;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(10,26,63,0.85) 0%, rgba(10,26,63,0.5) 100%);
+}
+.hero-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+.hero-content { color: var(--white); }
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(200,255,0,0.15);
+  border: 1px solid var(--yellow);
+  color: var(--yellow);
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1;
+  letter-spacing: 2px;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+h1 span { color: var(--yellow); display: block; }
+.hero-desc {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 480px;
+}
+.hero-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--yellow);
+  color: var(--blue-deep);
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+  letter-spacing: 0.5px;
+}
+.hero-phone:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(200,255,0,0.4);
+}
+
+/* FORM CARD */
+.hero-form-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+  padding: 2rem;
+}
+.hero-form-card h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  color: var(--yellow);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+.form-group label {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  color: var(--white);
+  font-family: 'Barlow', sans-serif;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, background 0.2s;
+  width: 100%;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: rgba(255,255,255,0.4); }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--yellow);
+  background: rgba(255,255,255,0.15);
+}
+.form-group select option { background: var(--blue-deep); color: var(--white); }
+.form-group textarea { resize: vertical; min-height: 90px; }
+.form-submit {
+  width: 100%;
+  background: var(--yellow);
+  color: var(--blue-deep);
+  border: none;
+  border-radius: 8px;
+  padding: 1rem;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.form-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(200,255,0,0.4);
+}
+.form-submit.submitted {
+  background: #2ecc71;
+  color: var(--white);
+  cursor: default;
+}
+.form-submit:disabled { opacity: 0.7; cursor: not-allowed; }
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 2rem;
+  color: var(--white);
+}
+.form-success h3 { color: var(--yellow); margin-bottom: 0.5rem; }
+
+/* TRUST BAR */
+.trust-bar {
+  background: var(--white);
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--gray-light);
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 600;
+  color: var(--blue-primary);
+  font-size: 0.95rem;
+}
+.trust-icon { font-size: 1.3rem; }
+
+/* SECTIONS */
+section { padding: 5rem 2rem; }
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.section-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--yellow-bright);
+  margin-bottom: 0.5rem;
+  filter: brightness(0.7) saturate(2);
+}
+.section-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: 2px;
+  color: var(--blue-deep);
+  margin-bottom: 1rem;
+}
+.section-desc {
+  color: var(--gray-text);
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* SERVICES */
+.services { background: var(--off-white); }
+.services-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.service-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid var(--gray-light);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(10,26,63,0.1);
+}
+.service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  background: var(--blue-deep);
+  width: 60px; height: 60px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.service-card h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+  color: var(--blue-deep);
+  margin-bottom: 0.6rem;
+}
+.service-card p {
+  color: var(--gray-text);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* GALLERY */
+.gallery { background: var(--white); }
+.gallery-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1rem;
+}
+.gallery-item:nth-child(3) { grid-column: span 1; grid-row: span 2; }
+.gallery-item {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+.gallery-item:hover img { transform: scale(1.04); }
+.gallery-item .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,26,63,0.7) 0%, transparent 60%);
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.gallery-item:hover .overlay { opacity: 1; }
+.gallery-item .overlay span {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* PHOTOS SECTION */
+.photos { background: var(--off-white); }
+.photos-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+.photos-grid .gallery-item img { min-height: 180px; }
+.photos-grid .overlay { opacity: 1; background: linear-gradient(to top, rgba(10,26,63,0.5) 0%, transparent 60%); }
+.photos-grid .overlay span {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+.photos-grid .photo-hidden { display: none; }
+.photos-toggle {
+  text-align: center;
+  margin-top: 2rem;
+}
+.photos-toggle .btn-outline {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: 2px solid var(--blue-primary);
+  border-radius: 50px;
+  color: var(--blue-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+  background: transparent;
+  cursor: pointer;
+  font-family: 'Barlow', sans-serif;
+  font-size: 1rem;
+}
+.photos-toggle .btn-outline:hover {
+  background: var(--blue-primary);
+  color: var(--white);
+}
+
+/* BEFORE/AFTER */
+.before-after {
+  background: var(--blue-deep);
+  color: var(--white);
+  text-align: center;
+}
+.before-after .section-title { color: var(--white); }
+.before-after .section-desc { color: rgba(255,255,255,0.6); }
+.ba-container { max-width: 800px; margin: 0 auto; }
+.ba-image-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 3px solid rgba(255,255,255,0.1);
+}
+.ba-image-wrap img { width: 100%; display: block; }
+.ba-labels {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin-top: 1.5rem;
+}
+.ba-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+.ba-dot { width: 12px; height: 12px; border-radius: 50%; }
+.ba-dot.before { background: #e74c3c; }
+.ba-dot.after { background: #2ecc71; }
+
+/* TESTIMONIAL */
+.testimonial {
+  background: var(--off-white);
+  text-align: center;
+}
+.testimonial-card {
+  max-width: 700px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 8px 40px rgba(10,26,63,0.06);
+  border: 1px solid var(--gray-light);
+  position: relative;
+}
+.testimonial-card::before {
+  content: '\201C';
+  position: absolute;
+  top: -10px; left: 30px;
+  font-size: 6rem;
+  font-family: 'Bebas Neue', sans-serif;
+  color: var(--yellow);
+  line-height: 1;
+  opacity: 0.4;
+}
+.stars {
+  color: #f0c030;
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  margin-bottom: 1.2rem;
+}
+.testimonial-text {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+.testimonial-author {
+  font-weight: 700;
+  color: var(--blue-primary);
+  font-size: 1rem;
+}
+
+/* CTA BANNER */
+.cta-banner {
+  background: var(--yellow);
+  text-align: center;
+  padding: 3rem 2rem;
+}
+.cta-banner h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: var(--blue-deep);
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+.cta-banner p {
+  color: var(--blue-primary);
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.cta-banner-btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-dark {
+  background: var(--blue-deep);
+  color: var(--white);
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+  letter-spacing: 0.5px;
+}
+.btn-dark:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(10,26,63,0.3);
+}
+.btn-outline-dark {
+  background: transparent;
+  border: 2px solid var(--blue-deep);
+  color: var(--blue-deep);
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.btn-outline-dark:hover {
+  background: var(--blue-deep);
+  color: var(--white);
+}
+
+/* FOOTER */
+footer {
+  background: #060f20;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  border-top: 3px solid var(--yellow);
+}
+footer a { color: var(--yellow); text-decoration: none; }
+
+/* LIGHTBOX */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(0,0,0,0.92);
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  cursor: pointer;
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 90%;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.lightbox-close {
+  position: absolute;
+  top: 1.5rem; right: 2rem;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 2.5rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0; right: 0;
+    background: rgba(10,26,63,0.98);
+    flex-direction: column;
+    padding: 1.5rem 2rem;
+    gap: 1.2rem;
+    border-bottom: 3px solid var(--yellow);
+  }
+  .nav-links.open { display: flex; }
+  .mobile-toggle { display: block; }
+  .hero { min-height: auto; padding: 85px 1.5rem 2rem; }
+  .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+  h1 { font-size: clamp(2.2rem, 9vw, 3.5rem); }
+  .trust-bar { gap: 1.5rem; }
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+  .gallery-item:nth-child(3) { grid-column: auto; grid-row: auto; }
+  .form-row { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+  .photos-grid { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header id="header">
+  <nav>
+    <a href="#" class="nav-logo">
+      <img src="images/logo.png" alt="Wash the City - Professional Pressure Washing">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">&#128295; Services</a></li>
+      <li><a href="#gallery">&#128247; Our Work</a></li>
+      <li><a href="#reviews">&#11088; Reviews</a></li>
+      <li><a href="tel:5074610198" class="nav-cta">&#9742; (507) 461-0198</a></li>
+    </ul>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-badge">&#128167; Licensed &amp; Insured</div>
+      <h1>HUDSON'S TRUSTED <span>PRESSURE WASHING PROS</span></h1>
+      <p class="hero-desc">Professional hot water pressure washing for residential, commercial, and agricultural properties in Hudson, WI and surrounding areas.</p>
+      <a href="tel:5074610198" class="hero-phone">&#9742; (507) 461-0198</a>
+    </div>
+    <div class="hero-form-card">
+      <h3>GET YOUR FREE ESTIMATE</h3>
+      <!-- Netlify Form -->
+      <form id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">NAME</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">PHONE</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">EMAIL</label>
+          <input type="email" id="email" name="email" placeholder="you@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="service">SERVICE NEEDED</label>
+          <select id="service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="Residential Washing">Residential Washing</option>
+            <option value="Commercial Building">Commercial Building</option>
+            <option value="Concrete / Driveway">Concrete / Driveway</option>
+            <option value="Roof Cleaning">Roof Cleaning</option>
+            <option value="Barn / Agricultural">Barn / Agricultural</option>
+            <option value="Vehicle / Equipment">Vehicle / Equipment</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">PROJECT DETAILS</label>
+          <textarea id="message" name="message" placeholder="Property size, special requests..."></textarea>
+        </div>
+        <button type="submit" class="form-submit" id="submitBtn">SEND MY REQUEST &#8594;</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><div class="trust-icon">&#9989;</div> Licensed &amp; Insured</div>
+  <div class="trust-item"><div class="trust-icon">&#128293;</div> Hot Water Equipment</div>
+  <div class="trust-item"><div class="trust-icon">&#11088;</div> 5-Star Rated</div>
+  <div class="trust-item"><div class="trust-icon">&#127968;</div> Residential &amp; Commercial</div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-header">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">OUR SERVICES</h2>
+    <p class="section-desc">All work performed with top-of-the-line hot water pressure washers for superior cleaning results every time.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">&#127968;</div>
+      <h3>RESIDENTIAL WASHING</h3>
+      <p>Houses, siding, decks, patios, and more. We restore your home's curb appeal with safe, effective hot water cleaning.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#127970;</div>
+      <h3>COMMERCIAL BUILDINGS</h3>
+      <p>Storefronts, offices, and commercial exteriors. Keep your business looking professional and inviting.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128739;</div>
+      <h3>CONCRETE &amp; DRIVEWAYS</h3>
+      <p>Driveways, sidewalks, and patios cleaned to look brand new. We remove years of grime, oil stains, and discoloration.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#127975;</div>
+      <h3>ROOF CLEANING</h3>
+      <p>Metal and shingle roofs cleaned carefully to remove moss, algae, and debris without damaging your materials.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#127806;</div>
+      <h3>BARN &amp; AGRICULTURAL</h3>
+      <p>Barn interiors, farm buildings, and agricultural equipment. We handle the tough, large-scale jobs others won't.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">&#128666;</div>
+      <h3>VEHICLE &amp; EQUIPMENT</h3>
+      <p>Trucks, heavy equipment, and fleet vehicles restored to like-new condition with thorough hot water pressure washing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-header">
+    <div class="section-label">See The Difference</div>
+    <h2 class="section-title">OUR WORK</h2>
+    <p class="section-desc">Real results from real jobs around Hudson, WI and the surrounding area.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/gallery-commercial-siding.jpg" alt="Commercial Siding" loading="lazy">
+      <div class="overlay"><span>Commercial Siding</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/gallery-driveway.jpg" alt="Driveway Cleaning" loading="lazy">
+      <div class="overlay"><span>Driveway Cleaning</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/gallery-barn.jpg" alt="Barn Interior" loading="lazy">
+      <div class="overlay"><span>Barn Interior</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/gallery-roof.jpg" alt="Roof Cleaning" loading="lazy">
+      <div class="overlay"><span>Roof Cleaning</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/gallery-residential.jpg" alt="Residential Washing" loading="lazy">
+      <div class="overlay"><span>Residential Washing</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE & AFTER -->
+<section class="before-after" id="before-after">
+  <div class="section-header">
+    <div class="section-label" style="color: rgba(200,255,0,0.7);">Transformations</div>
+    <h2 class="section-title">BEFORE &amp; AFTER</h2>
+    <p class="section-desc">See what professional hot water pressure washing can do.</p>
+  </div>
+  <div class="ba-container">
+    <div class="ba-image-wrap">
+      <img src="images/before-after.jpg" alt="Before and After pressure washing">
+    </div>
+    <div class="ba-labels">
+      <div class="ba-label"><div class="ba-dot before"></div> Before</div>
+      <div class="ba-label"><div class="ba-dot after"></div> After</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="testimonial" id="reviews">
+  <div class="section-header">
+    <div class="section-label">What People Say</div>
+    <h2 class="section-title">CUSTOMER REVIEWS</h2>
+  </div>
+  <div id="testimonialCarousel"></div>
+</section>
+
+<!-- CUSTOMER PHOTOS -->
+<section class="photos">
+  <div class="section-header">
+    <div class="section-label">Real Results</div>
+    <h2 class="section-title">CUSTOMER PHOTOS</h2>
+    <p class="section-desc">Photos shared by our happy customers from their completed jobs.</p>
+  </div>
+  <div class="photos-grid" id="photosGrid">
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_138---e8d1da9a-3467-455e-8c62-f0ff91e0167f.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_139---1bd07084-edb7-4d6b-b4e3-565003ec7915.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_140---5fd1ee95-1b2c-470c-be1c-c0c77f833072.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_141---c27d3497-2835-4625-a488-fe5a8e785651.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_142---4ffc75a6-90cd-45b4-beda-de7fe1149b5d.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_143---f58436da-7c1d-42fb-91e8-d6bed0f589b8.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_144---9bd4d19a-d57e-41a3-bdd6-e81b529d73cb.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_145---05c13455-cc04-424e-aa76-75fd4edab918.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_146---d84cc8a4-1215-43de-a123-f77b90efc02f.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_147---8c269443-fc56-4daf-883e-0ca8c400d6a4.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_59---861d2928-54ea-446b-a517-3e689dc2180f.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_61---389247b1-2202-4ca4-a42f-515e143c2e75.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_67---17ef8db8-ae27-4c56-8c64-d74214382096.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/file_69---90b222f0-0786-4e8b-9014-6968a7a745d7.jpg" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/image_2026-03-18_11-37-23---5e366843-fda7-4c65-b267-8a12a0eea205.png" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox(this)">
+      <img src="images/reviews/image_2026-03-18_11-51-15---3269ea10-06f2-4f69-8f43-686b33311e3f.png" alt="Customer photo" loading="lazy">
+      <div class="overlay"><span>Customer Photo</span></div>
+    </div>
+  </div>
+  <div class="photos-toggle">
+    <button id="togglePhotosBtn" class="btn-outline">See more</button>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <h2>READY TO SEE THE DIFFERENCE?</h2>
+  <p>Call today or scroll up to request your free, no-obligation estimate.</p>
+  <div class="cta-banner-btns">
+    <a href="tel:5074610198" class="btn-dark">&#9742; Call (507) 461-0198</a>
+    <a href="#home" class="btn-outline-dark">&#8593; Get Free Estimate</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Wash The City, LLC &mdash; Professional Pressure Washing &mdash; Hudson, WI</p>
+  <p style="margin-top:0.4rem;"><a href="tel:5074610198">(507) 461-0198</a></p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <img src="" alt="Full size" id="lightboxImg">
+</div>
+
+<script>
+// Mobile nav toggle
+const toggle = document.getElementById('mobileToggle');
+const navLinks = document.getElementById('navLinks');
+if (toggle && navLinks) {
+  toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+}
+
+// Header scroll effect
+const header = document.getElementById('header');
+if (header) {
+  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 50));
+}
+
+// Lightbox functions
+function openLightbox(el) {
+  document.getElementById('lightboxImg').src = el.querySelector('img').src;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// Scroll animation observer
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.service-card, .gallery-item, .testimonial-card').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+  observer.observe(el);
+});
+
+// Netlify form submission with AJAX (shows success message without page reload)
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var form = this;
+  var submitBtn = document.getElementById('submitBtn');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+
+  var formData = new FormData(form);
+  fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams(formData).toString()
+  })
+  .then(function(response) {
+    if (response.ok) {
+      submitBtn.textContent = '✅ Your request has been submitted!';
+      submitBtn.classList.add('submitted');
+      form.reset();
+    } else {
+      submitBtn.textContent = 'SEND MY REQUEST →';
+      submitBtn.disabled = false;
+      alert('Something went wrong. Please try again or call us directly.');
+    }
+  })
+  .catch(function() {
+    submitBtn.textContent = 'SEND MY REQUEST →';
+    submitBtn.disabled = false;
+    alert('Something went wrong. Please try again or call us directly.');
+  });
+});
+
+// Testimonial carousel
+const reviews = [
+  {
+    text: "I just hired Wash the City for a major fire cleanup, Darin did an amazing job. I was impressed with both quality and work ethic, he was committed to getting the job done and doing great work. Don't hesitate for a second. Great service!",
+    author: "Andi Dickson",
+    rating: 5
+  },
+  {
+    text: "Darin was terrific. Professional and friendly. Explained what he was doing and how. His work was great! The house looks great and the soffits and facia and gutters are all super clean! He made sure we were satisfied with the work and walked around with us to inspect his work. We will use him again!",
+    author: "Jim Gianforte",
+    rating: 5
+  },
+  {
+    text: "Darin is a high quality person that does high quality work. He really does treat your house like it is his house. He hosed down my deck and my A/C while he was doing my house just cause he saw that it needed to be done. He got areas clean that I wasn't even able to reach myself. I'd definitely recommend him!",
+    author: "Brandon Nelson",
+    rating: 5
+  },
+  {
+    text: "I really enjoyed working with Darin. He walked the property with me and listened to my cleaning concerns before beginning the job. Now the townhome, patio, deck and brick retaining wall all are sparkling clean. Darin provided a great service at a fair price. Highly recommend!",
+    author: "Nancy Andreasen",
+    rating: 5
+  },
+  {
+    text: "Awesome work! I needed my house and garage power washed for selling. I was having a huge headache with my hired deck painters. They kept delaying in getting the paint job done, resulting in me having to reschedule Darrin three different times, but he was extremely accommodating. The house looks brand new!",
+    author: "Stephanie Christel",
+    rating: 5
+  },
+  {
+    text: "I just hired Wash the City to wash my house and garage and they did a phenomenal job. We had a lot of dirt and grime caked on the soffits and gutters and they now look brand new! My house and garage now sparkle. I would highly recommend their services to anyone looking to clean up their home or garage.",
+    author: "Dustin Harkins",
+    rating: 5
+  },
+  {
+    text: "Darin arrived early and explained the process of cleaning the home. The end result literally transformed our dull and dingy home to one with beautiful curb appeal! I highly recommend you consider Wash the City for your next project!!",
+    author: "Susan Renee",
+    rating: 5
+  },
+  {
+    text: "We were extremely happy with the results of the cleaning of our stone and stucco home. The materials used were very gentle on the stone but very efficient. It looks like we have a brand new house. No more dark or orange areas. Will definitely use them again!",
+    author: "Genell Brandell",
+    rating: 5
+  },
+  {
+    text: "We hired Wash the City to wash our gutters and front sidewalk. Our sidewalk had some deep stains from leaves last fall that we were unable to get out but after Wash the City had finished they looked brand new! Highly recommend!",
+    author: "Seth Wright",
+    rating: 5
+  },
+  {
+    text: "Good communication, arrived on time, and did a thorough and excellent job of washing the house. Can't believe what a difference it made in the appearance of the house! Would hire again next year.",
+    author: "Michael Stearney",
+    rating: 5
+  }
+];
+
+(function() {
+  const container = document.getElementById('testimonialCarousel');
+  if (!container) return;
+  let currentIndex = 0;
+  const interval = 4000;
+  function renderReview(index) {
+    const review = reviews[index];
+    const stars = '★'.repeat(review.rating) + '☆'.repeat(5 - review.rating);
+    container.innerHTML = `
+      <div class="testimonial-card" style="opacity:1; transform:translateY(0); transition:opacity 0.5s ease, transform 0.5s ease;">
+        <div class="stars">${stars}</div>
+        <p class="testimonial-text">"${review.text}"</p>
+        <div class="testimonial-author">${review.author}</div>
+      </div>
+    `;
+  }
+  function nextReview() {
+    currentIndex = (currentIndex + 1) % reviews.length;
+    renderReview(currentIndex);
+  }
+  renderReview(currentIndex);
+  setInterval(nextReview, interval);
+})();
+
+// Photo gallery "See more" toggle
+(function() {
+  const btn = document.getElementById('togglePhotosBtn');
+  const grid = document.getElementById('photosGrid');
+  if (!btn || !grid) return;
+  const items = grid.querySelectorAll('.gallery-item');
+  const hiddenItems = [];
+  items.forEach((item, index) => {
+    if (index >= 4) {
+      item.classList.add('photo-hidden');
+      hiddenItems.push(item);
+    }
+  });
+  if (hiddenItems.length === 0) {
+    btn.style.display = 'none';
+    return;
+  }
+  btn.addEventListener('click', function() {
+    const isCollapsed = hiddenItems[0].classList.contains('photo-hidden');
+    hiddenItems.forEach(item => {
+      item.classList.toggle('photo-hidden', !isCollapsed);
+    });
+    btn.textContent = isCollapsed ? 'Show Less' : 'See All (' + hiddenItems.length + ' more)';
+    if (isCollapsed) {
+      hiddenItems[0].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
